@@ -17,27 +17,27 @@ export function generateStaticParams() {
 const SERVICE_SEO: Record<string, { title: string; description: string }> = {
   'software-engineering': {
     title: 'Custom Software Engineering & Web Development',
-    description: 'High-performance web applications, mobile platforms, and desktop systems engineered around your exact operational workflows and business objectives.',
+    description: 'Web applications, mobile platforms and desktop systems built around the way your business works.',
   },
   'cloud-architecture': {
-    title: 'Cloud Architecture & Zero-Downtime Migration',
-    description: 'Strategic cloud design, workload assessment, and resilient multi-cloud migrations across AWS, Azure, and Google Cloud with verified disaster recovery.',
+    title: 'Cloud Architecture & Migration',
+    description: 'Cloud design, workload assessment and migrations across AWS, Azure and Google Cloud, with recovery planning.',
   },
   'infrastructure': {
     title: 'IT Infrastructure Design & Systems Operations',
-    description: 'Dependable enterprise IT infrastructure, virtualization, network design, and server administration built to maintain continuity across your operations.',
+    description: 'IT infrastructure, virtualization, network design and server administration for everyday operations.',
   },
   'devops-automation': {
     title: 'DevOps CI/CD Automation & Delivery Pipelines',
-    description: 'Streamline software delivery with automated CI/CD pipelines, repeatable infrastructure as code, container orchestration, and continuous testing checks.',
+    description: 'Automated CI/CD pipelines, infrastructure as code, container orchestration and continuous testing for software delivery.',
   },
   'ai-automation': {
-    title: 'AI & Intelligent Workflow Automation Systems',
-    description: 'Transform manual operational overhead into automated intelligent workflows, custom AI integrations, and reliable data pipelines built for efficiency.',
+    title: 'AI & Workflow Automation',
+    description: 'Workflow automation, custom AI integrations and data pipelines for repetitive operational work.',
   },
   'security-engineering': {
     title: 'Security Engineering & Application Hardening',
-    description: 'Protect business-critical data with defense-in-depth security engineering, rigorous access control architectures, vulnerability auditing, and encryption.',
+    description: 'Access control, encryption and application hardening for the systems that hold your data.',
   },
 };
 
@@ -89,7 +89,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         <ServiceDiagram kind={service.kind} label={service.name} nodes={service.nodes} />
       </section>
       <section className="site-section site-container">
-        <SectionHeading title="What we can build together." />
+        <SectionHeading title="What this service includes." />
         <div className="site-deliverables">
           {service.deliverables.map((item) => (
             <Reveal key={item.title}>
@@ -110,8 +110,8 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       <section className="site-section site-container">
         <SectionHeading
           title="Related engineering disciplines."
-          description="Explore complementary capabilities across our practice."
-          action="All services"
+          description="Other services your team may need."
+          action="View all services"
           href="/services"
         />
         <div className="site-deliverables">
@@ -120,7 +120,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
               <h3>{rel.name}</h3>
               <p>{rel.summary}</p>
               <Link className="site-inline-link" href={`/services/${rel.slug}`}>
-                Explore service <ArrowUpRight />
+                View service details <ArrowUpRight />
               </Link>
             </Reveal>
           ))}
@@ -128,7 +128,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       </section>
       <DeliveryProcess />
       <Faq />
-      <PageClose service={slug} title="A clear next step." />
+      <PageClose service={slug} title="Scope this service." />
     </>
   );
 }

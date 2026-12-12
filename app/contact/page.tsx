@@ -9,7 +9,7 @@ import { getContactPageSchema } from '@/lib/schema';
 
 export const metadata = siteMetadata(
   'Contact Our Engineering Team to Start a Project',
-  'Reach out to Laxitech to discuss custom software engineering, cloud architecture, Pakistan VPS hosting, or enterprise workflow automation partnerships.',
+  'Tell us what you are building. Talk to the Laxitech engineering team about software, cloud, hosting or automation, and get a clear next step.',
   '/contact'
 );
 
@@ -26,7 +26,7 @@ export default async function ContactPage({ searchParams }: { searchParams: Prom
       <JsonLd data={getContactPageSchema()} />
       <PageIntro
         breadcrumbs={breadcrumbs}
-        lines={['Let’s build', 'what’s next.']}
+        lines={['Contact Laxitech.', 'Start a project.']}
         description="A new product, a technical challenge or something you are still working out. We’d like to hear about it."
         action="Write to us"
         href={`mailto:${SITE.email}`}
@@ -34,7 +34,7 @@ export default async function ContactPage({ searchParams }: { searchParams: Prom
       <section className="site-container site-contact-layout">
         <aside className="site-contact-aside">
           <h2>Talk to the<br />engineering team.</h2>
-          <p>Tell us where you are and where you want to go. We’ll help you work through the next step.</p>
+          <p>Tell us what you’re working on and what you need. We’ll help you work out the next step.</p>
           <a href={`mailto:${SITE.email}`}>
             <Mail />
             <span>

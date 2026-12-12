@@ -12,12 +12,10 @@ import { Reveal, SectionHeading } from '@/components/site/Primitives';
 import { EngineeringIllustration, type IllustrationKind } from '@/components/illustrations/EngineeringIllustration';
 import { INSIGHTS } from '@/data/insights';
 import { SITE, SITE_URL } from '@/data/laxitechSite';
-import { JsonLd } from '@/components/seo/JsonLd';
-import { getOrganizationSchema, getWebSiteSchema } from '@/lib/schema';
 
-const HOME_TITLE = 'Laxitech | Software, cloud & engineering';
+const HOME_TITLE = 'Laxitech | Software, Cloud & Engineering in Pakistan';
 const HOME_DESCRIPTION =
-  'Custom software, intelligent automation and dependable infrastructure. Laxitech is your engineering partner from idea to operation and beyond.';
+  'Laxitech builds custom software, cloud infrastructure and automation for businesses in Pakistan, with one engineering team from idea to operation.';
 
 export const metadata: Metadata = {
   title: {
@@ -67,11 +65,10 @@ export default function HomePage() {
 
   return (
     <div className="site-home">
-      <JsonLd data={[getOrganizationSchema(), getWebSiteSchema()]} />
       <HeroHeader direction="editorial" showTable={false} />
       <section className="site-technology site-container" data-atmosphere="beams" aria-label="Engineering technologies">
         <Reveal>
-          <p>Good engineering starts with proven foundations.</p>
+          <p>Platforms we build with.</p>
           <LogoCloud />
         </Reveal>
       </section>
@@ -83,9 +80,9 @@ export default function HomePage() {
       <DeliveryProcess />
       <section className="site-section site-container" data-atmosphere="rays">
         <SectionHeading
-          title={<>Engineering insights.<br />Practical guidance.</>}
+          title="Engineering insights."
           description="Guidance on infrastructure, cloud migration and business email from our practice."
-          action="All insights"
+          action="View all insights"
           href="/insights"
         />
         <div className="site-insights-grid">
@@ -99,7 +96,7 @@ export default function HomePage() {
                 <div className="site-insight-text">
                   <h2>{article.title}</h2>
                   <p>{article.description}</p>
-                  <span>Read guide <ArrowUpRight /></span>
+                  <span>Read the guide <ArrowUpRight /></span>
                 </div>
               </Link>
             </Reveal>

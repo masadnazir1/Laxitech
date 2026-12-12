@@ -8,7 +8,7 @@ import { siteMetadata } from '@/lib/siteMetadata';
 
 export const metadata = siteMetadata(
   'Engineering Solutions for Growing Businesses',
-  'Tailored engineering solutions from Laxitech to launch new digital products, modernize legacy business systems, and scale infrastructure sustainably.',
+  'Engineering support to launch a new product, modernize an existing system or add engineering capacity to your team.',
   '/solutions'
 );
 
@@ -22,8 +22,8 @@ export default function SolutionsPage() {
     <>
       <PageIntro
         breadcrumbs={breadcrumbs}
-        lines={['Built for', 'your kind of work.']}
-        description="A new idea, an existing platform or a team that needs another pair of experienced hands. Start where you are."
+        lines={['Engineering support', 'for each stage.']}
+        description="A new idea, an existing platform or a team that needs more engineering capacity. Start with the track that matches your situation."
       />
       <section className="site-container site-solution-tracks">
         {SOLUTION_TRACKS.map((track, index) => (
@@ -60,7 +60,7 @@ export default function SolutionsPage() {
         ))}
       </section>
       <section className="site-section site-container">
-        <SectionHeading title="A partnership that fits." />
+        <SectionHeading title="Ways to work together." />
         <div className="site-engagements">
           {[
             ['A defined project', 'An agreed scope, milestones and deliverables for a specific outcome.'],

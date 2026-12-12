@@ -9,7 +9,7 @@ import { getGxmailProductSchema } from '@/lib/schema';
 
 export const metadata = siteMetadata(
   'GXMail Secure Business Email Hosting Plans',
-  'Professional custom domain business email with dedicated storage, strict SPF/DKIM/DMARC deliverability, modern webmail, and centralized administration.',
+  'Custom-domain business email with shared mailbox storage, SPF/DKIM/DMARC authentication, webmail and central administration.',
   '/products/gxmail'
 );
 
@@ -38,8 +38,8 @@ export default function GxmailPage() {
       <JsonLd data={getGxmailProductSchema()} />
       <PageIntro
         breadcrumbs={breadcrumbs}
-        lines={['Your business.', 'Your email.']}
-        description="Meet GXMail. Custom-domain email with three clear plans for your domains, mailboxes, shared storage and application sending."
+        lines={['Business email', 'on your own domain.']}
+        description="GXMail is custom-domain email with three plans for domains, mailboxes, shared storage and application sending."
         action="Get GXMail"
         href={SITE.mailSignup}
         external
@@ -63,7 +63,7 @@ export default function GxmailPage() {
         </div>
       </section>
       <section className="site-section site-container">
-        <SectionHeading title={<>Your email.<br />Under your control.</>} />
+        <SectionHeading title="Email that runs on your domain." />
         <div className="site-feature-grid">
           {features.map(({ Icon, title, text }) => (
             <Reveal key={title}>
@@ -87,8 +87,8 @@ export default function GxmailPage() {
           ))}
         </div>
       </section>
-      <Faq items={MAIL_FAQS} title="A clearer inbox starts here." />
-      <PageClose service="GXMail" title="Your next conversation starts here." />
+      <Faq items={MAIL_FAQS} title="GXMail questions." />
+      <PageClose service="GXMail" title="Move your email to GXMail." />
     </>
   );
 }

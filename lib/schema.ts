@@ -64,7 +64,7 @@ export function getAboutPageSchema() {
     '@type': 'AboutPage',
     '@id': `${SITE_URL}/about#webpage`,
     url: `${SITE_URL}/about`,
-    name: 'About Our Engineering Team & Technology Partner | Laxitech',
+    name: 'About Laxitech | Software & Cloud Engineering Team',
     description:
       'Laxitech combines software engineering, cloud architecture and infrastructure operations in one practical engineering partnership.',
     isPartOf: { '@id': WEBSITE_ID },
@@ -92,7 +92,7 @@ export function getServicesCollectionSchema() {
     '@type': 'CollectionPage',
     '@id': `${SITE_URL}/services#webpage`,
     url: `${SITE_URL}/services`,
-    name: 'Engineering Services & Systems Architecture | Laxitech',
+    name: 'Engineering Services | Software, Cloud & DevOps | Laxitech',
     description:
       'Software, cloud architecture, infrastructure, DevOps, AI automation and security engineering from one team.',
     isPartOf: { '@id': WEBSITE_ID },
@@ -133,9 +133,9 @@ export function getProductsCollectionSchema() {
     '@type': 'CollectionPage',
     '@id': `${SITE_URL}/products#webpage`,
     url: `${SITE_URL}/products`,
-    name: 'Cloud Products, Business Email & Messaging API | Laxitech',
+    name: 'Cloud Products | VPS, Business Email & API | Laxitech',
     description:
-      'Explore Pakistan-hosted NVMe cloud infrastructure, GXMail business email and the GXNotify multi-channel notification API.',
+      'Pakistan-hosted VPS hosting, GXMail business email and the GXNotify multi-channel notification API from Laxitech.',
     isPartOf: { '@id': WEBSITE_ID },
     mainEntity: {
       '@type': 'ItemList',
@@ -159,7 +159,7 @@ export function getVpsProductSchema() {
     url: `${SITE_URL}/products/vps`,
     name: 'Pakistan VPS Hosting',
     description:
-      'Pakistan-hosted NVMe VPS plans starting from PKR 999 per month with sub-10ms domestic latency and local PKR billing.',
+      'Pakistan-hosted VPS plans starting from PKR 2,500 per month, with up to 8 vCPU cores, 24 GB RAM, SSD or NVMe storage, unlimited traffic and local PKR billing.',
     brand: {
       '@type': 'Brand',
       name: SITE.name,

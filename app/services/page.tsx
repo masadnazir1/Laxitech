@@ -9,8 +9,8 @@ import { JsonLd } from '@/components/seo/JsonLd';
 import { getServicesCollectionSchema } from '@/lib/schema';
 
 export const metadata = siteMetadata(
-  'Engineering Services & Systems Architecture',
-  'End-to-end engineering services: bespoke software engineering, multi-cloud architecture, DevOps automation, AI workflows, and zero-trust security.',
+  'Engineering Services | Software, Cloud & DevOps',
+  'Six engineering services under one team: custom software, cloud architecture, infrastructure, DevOps automation, AI workflows and security.',
   '/services'
 );
 
@@ -25,7 +25,7 @@ export default function ServicesPage() {
       <JsonLd data={getServicesCollectionSchema()} />
       <PageIntro
         breadcrumbs={breadcrumbs}
-        lines={['Built around', 'your ambition.']}
+        lines={['Engineering', 'services across', 'six disciplines.']}
         description="A complete engineering practice, or the specialist support your team needs next."
       />
       <section className="site-container site-service-directory">
@@ -45,7 +45,7 @@ export default function ServicesPage() {
                 ))}
               </ul>
               <Link className="site-inline-link" href={`/services/${service.slug}`}>
-                Explore the service <ArrowUpRight />
+                View service details <ArrowUpRight />
               </Link>
             </div>
             <ServiceDiagram kind={service.kind} label={service.name} nodes={service.nodes} />

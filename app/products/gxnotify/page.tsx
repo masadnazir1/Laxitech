@@ -8,8 +8,8 @@ import { JsonLd } from '@/components/seo/JsonLd';
 import { getGxnotifyProductSchema } from '@/lib/schema';
 
 export const metadata = siteMetadata(
-  'GXNotify Multi-Channel Notification API Suite',
-  'Unified developer API for automated Email, SMS, and FCM Push notifications with rich templating, delivery analytics, retries, and transparent pricing.',
+  'GXNotify Email, SMS & Push Notification API',
+  'Developer API for transactional email, SMS and FCM push notifications, with templates, delivery history, retries and monthly PKR pricing.',
   '/products/gxnotify',
 );
 
@@ -33,12 +33,12 @@ export default function GxnotifyPage() {
     },
     {
       Icon: Layers3,
-      title: 'Reuse the work.',
+      title: 'Reuse templates and subscribers.',
       text: 'Manage variable-powered templates, subscribers, opt-out state and project API keys from one dashboard.',
     },
     {
       Icon: RefreshCw,
-      title: 'Follow every attempt.',
+      title: 'Trace every delivery attempt.',
       text: 'Use bounded retries, dead-letter handling, signed webhooks and delivery history to investigate failures.',
     },
   ];
@@ -54,7 +54,7 @@ export default function GxnotifyPage() {
       <JsonLd data={getGxnotifyProductSchema()} />
       <PageIntro
         breadcrumbs={breadcrumbs}
-        lines={['Every notification.', 'One simple API.']}
+        lines={['Email, SMS and push', 'in one API.']}
         description="GXNotify gives your applications one workflow for email, SMS and FCM push, with your providers and a clear record of every delivery."
         action="Create account"
         href={SITE.notifySignUp}
@@ -82,7 +82,7 @@ export default function GxnotifyPage() {
         </div>
       </section>
       <section className="site-section site-container">
-        <SectionHeading title={<>Keep delivery logic.<br />Out of your application.</>} />
+        <SectionHeading title="Keep delivery logic out of your application." />
         <div className="site-feature-grid">
           {features.map(({ Icon, title, text }) => (
             <Reveal key={title}>
@@ -106,8 +106,8 @@ export default function GxnotifyPage() {
           ))}
         </div>
       </section>
-      <Faq items={NOTIFY_FAQS} title="Build notifications on clearer foundations." />
-      <PageClose service="GXNotify" title="Need help planning your notification flow?" />
+      <Faq items={NOTIFY_FAQS} title="GXNotify questions." />
+      <PageClose service="GXNotify" title="Plan your notification flow." />
     </>
   );
 }

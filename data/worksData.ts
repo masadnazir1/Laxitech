@@ -15,7 +15,7 @@ export const ALL_WORKS: WorkProject[] = [
   {
     id: "lx-pakistan-vps",
     slug: "vixion-studio",
-    title: "Pakistan NVMe Cloud VPS",
+    title: "Pakistan Cloud VPS",
     category: "VPS Hosting",
     image: "/snapshots/vixion.png",
     url: "https://cloud.laxitech.com/",

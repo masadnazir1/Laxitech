@@ -62,7 +62,7 @@ export const SERVICE_CARDS: ServiceCardData[] = [
     href: "/services/cms-and-dynamic-websites",
     title: "Pakistan Hosted VPS\n& NVMe Cloud",
     description:
-      "Low-latency (<5ms) Pakistan in-country VPS hosting with Enterprise NVMe SSD storage, data sovereignty compliance, and billing in PKR.",
+      "Low-latency (<5ms) Pakistan in-country VPS hosting with SSD and NVMe storage, data sovereignty compliance, and billing in PKR.",
   },
   {
     id: "5e898e7b-3e0e-4821-8176-66202a1739d7",

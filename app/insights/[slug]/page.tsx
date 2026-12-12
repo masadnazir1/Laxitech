@@ -12,15 +12,15 @@ export function generateStaticParams() { return INSIGHTS.map(({ slug }) => ({ sl
 const INSIGHT_SEO: Record<string, { title: string; description: string }> = {
   'choosing-a-vps': {
     title: 'How to Choose the Right VPS for Your Workload',
-    description: 'A comprehensive engineering guide on sizing CPU, RAM, NVMe storage, and network bandwidth to select the ideal virtual server for your web applications.',
+    description: 'A guide to sizing CPU, RAM, storage and bandwidth before you choose a server.',
   },
   'planning-a-cloud-migration': {
-    title: 'Step-by-Step Enterprise Cloud Migration Plan',
-    description: 'Essential engineering roadmap for executing a smooth cloud migration: dependency mapping, database synchronization, risk mitigation, and rollback plans.',
+    title: 'A Step-by-Step Cloud Migration Plan',
+    description: 'A practical plan for a cloud migration: dependency mapping, recovery and validation, and a rollback path.',
   },
   'business-email-authentication': {
     title: 'Configuring SPF, DKIM & DMARC for Email Trust',
-    description: 'Learn how to protect your domain reputation, prevent email spoofing, and guarantee inbox deliverability with correct SPF, DKIM, and DMARC configurations.',
+    description: 'What SPF, DKIM and DMARC do for a business domain, and how to configure them.',
   },
 };
 
@@ -63,7 +63,7 @@ export default async function InsightPage({ params }: { params: Promise<{ slug: 
       <article className="site-container site-article-layout">
         <aside>
           <Link href="/insights">
-            <ArrowLeft />All insights
+            <ArrowLeft />View all insights
           </Link>
           <span>{article.category}</span>
           <nav aria-label="Article contents">
@@ -75,7 +75,7 @@ export default async function InsightPage({ params }: { params: Promise<{ slug: 
           </nav>
           {relatedService && (
             <div className="pt-6 border-t border-line-strong mt-6 text-sm">
-              <span className="block text-xs uppercase tracking-wider text-fg-muted mb-2">Related discipline</span>
+              <span className="block text-xs uppercase tracking-wider text-fg-muted mb-2">Service</span>
               <Link
                 href={`/services/${relatedService.slug}`}
                 className="group flex items-center justify-between text-fg font-medium hover:text-accent transition-colors"
@@ -97,9 +97,9 @@ export default async function InsightPage({ params }: { params: Promise<{ slug: 
           ))}
           {relatedService && (
             <section className="pt-8 border-t border-line-strong mt-12">
-              <h2 className="text-xl font-medium">Explore related engineering capability</h2>
+              <h2 className="text-xl font-medium">Related service</h2>
               <p className="mt-3 text-fg-muted">
-                Learn more about how our team approaches {relatedService.name.toLowerCase()} in production environments:
+                Read more about how we approach {relatedService.name} in production.
               </p>
               <div className="mt-4">
                 <Link
@@ -114,7 +114,7 @@ export default async function InsightPage({ params }: { params: Promise<{ slug: 
           )}
         </div>
       </article>
-      <PageClose service={article.relatedService} title="Put the thinking into practice." />
+      <PageClose service={article.relatedService} title="Talk through your project." />
     </>
   );
 }

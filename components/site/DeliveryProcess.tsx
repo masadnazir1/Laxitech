@@ -10,7 +10,7 @@ export function DeliveryProcess() {
   return (
     <section className="site-section site-container" id="process" data-atmosphere="mesh">
       <SectionHeading
-        title={<>Good work.<br />Clear progress.</>}
+        title="How we work."
         description="You should always know what we’re building, why it matters and what comes next."
       />
       <div className="site-process-grid">

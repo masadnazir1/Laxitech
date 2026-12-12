@@ -5,7 +5,7 @@ import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
 import { GENERAL_FAQS } from '@/data/laxitechSite';
 import { SectionHeading } from './Primitives';
 
-export function Faq({ items = GENERAL_FAQS, title = 'A few good questions.' }: { items?: readonly { question: string; answer: string }[]; title?: string }) {
+export function Faq({ items = GENERAL_FAQS, title = 'Common questions.' }: { items?: readonly { question: string; answer: string }[]; title?: string }) {
   const [open, setOpen] = useState<number | null>(0);
   const id = useId();
   const reduced = useReducedMotion();

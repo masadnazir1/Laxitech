@@ -47,6 +47,6 @@ export function SectionHeading({ title, description, action, href }: { title: Re
   return <div className="site-section-heading"><Reveal><h2>{title}</h2>{description && <p>{description}</p>}</Reveal>{action && href && <SiteButton href={href} secondary>{action}</SiteButton>}</div>;
 }
 
-export function PageClose({ title = 'Let’s make it happen.', description = 'Tell us what you are working on. We’ll help you find a clear next step.', service }: { title?: string; description?: string; service?: string }) {
+export function PageClose({ title = 'Start a project.', description = 'Tell us what you are working on. We’ll help you find a clear next step.', service }: { title?: string; description?: string; service?: string }) {
   return <section className="site-container site-page-close" data-atmosphere="rays"><Reveal className="site-close-inner"><div><h2>{title}</h2><p>{description}</p></div><SiteButton href={service ? `/contact?service=${encodeURIComponent(service)}` : '/contact'}>Start a conversation</SiteButton></Reveal></section>;
 }

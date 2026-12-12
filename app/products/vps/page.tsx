@@ -8,8 +8,8 @@ import { JsonLd } from '@/components/seo/JsonLd';
 import { getVpsProductSchema } from '@/lib/schema';
 
 export const metadata = siteMetadata(
-  'High-Performance Pakistan NVMe VPS Hosting',
-  'Ultra-fast Pakistan-hosted NVMe VPS servers starting at PKR 999/mo. Benefit from sub-10ms local latency, dedicated resources, and seamless PKR billing.',
+  'Pakistan VPS Hosting from PKR 2,500/mo',
+  'Pakistan-hosted VPS from PKR 2,500/mo. 4 to 8 vCPU cores, 8 to 24 GB RAM, SSD or NVMe storage and up to a 600 Mbit/s port, with local PKR billing.',
   '/products/vps'
 );
 
@@ -22,9 +22,9 @@ export default function VpsPage() {
 
   const features = [
     { Icon: Globe2, title: 'Closer to your audience.', text: 'In-country hosting for applications and businesses serving Pakistan.' },
-    { Icon: HardDrive, title: 'NVMe at the foundation.', text: 'Enterprise NVMe storage across the published VPS tiers.' },
+    { Icon: HardDrive, title: 'Fast local storage.', text: 'SSD storage across the tiers, with NVMe on the Pro plan.' },
     { Icon: Terminal, title: 'Your stack, your setup.', text: 'Run your applications, containers and preferred operating environment.' },
-    { Icon: ShieldCheck, title: 'Support behind the service.', text: 'Discuss managed setup, backups and ongoing infrastructure operations.' },
+    { Icon: ShieldCheck, title: 'Managed options.', text: 'Discuss managed setup, backups and ongoing infrastructure operations.' },
   ];
 
   return (
@@ -32,13 +32,13 @@ export default function VpsPage() {
       <JsonLd data={getVpsProductSchema()} />
       <PageIntro
         breadcrumbs={breadcrumbs}
-        lines={['Your next', 'deployment.']}
-        description="Pakistan-hosted NVMe compute. Clear resource tiers, local billing and an engineering team you can talk to."
+        lines={['VPS hosting', 'in Pakistan.']}
+        description="Pakistan-hosted compute. Clear resource tiers, local billing and an engineering team you can talk to."
         action="Compare the plans"
         href="#pricing"
       >
         <SiteButton href={SITE.cloudPortal} secondary external>
-          Cloud portal
+          Open cloud portal
         </SiteButton>
       </PageIntro>
       <section className="site-container site-product-hero-art">
@@ -48,7 +48,7 @@ export default function VpsPage() {
             <strong>Pakistan</strong>Local hosting
           </span>
           <span>
-            <strong>NVMe</strong>Enterprise storage
+            <strong>SSD</strong>Fast local storage
           </span>
           <span>
             <strong>PKR</strong>Monthly billing
@@ -83,7 +83,7 @@ export default function VpsPage() {
         </Reveal>
       </section>
       <Faq items={CLOUD_FAQS} title="Before you deploy." />
-      <PageClose service="infrastructure" title="Let’s find the right fit." />
+      <PageClose service="infrastructure" title="Scope your VPS." />
     </>
   );
 }

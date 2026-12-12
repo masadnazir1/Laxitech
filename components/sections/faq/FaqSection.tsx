@@ -41,7 +41,7 @@ const FAQ_ITEMS: FaqItem[] = [
     id: 5,
     question: 'What are the key advantages of Pakistan Hosted VPS with NVMe?',
     answer:
-      'Our Pakistan-hosted VPS infrastructure delivers sub-5ms local latency, satisfies domestic data sovereignty requirements, allows billing directly in PKR without foreign transaction fees, and runs on high-throughput Enterprise NVMe SSD storage with a 99.9% network uptime guarantee.',
+      'Our Pakistan-hosted VPS infrastructure delivers sub-5ms local latency, satisfies domestic data sovereignty requirements, allows billing directly in PKR without foreign transaction fees, and runs on SSD and NVMe storage with a 99.9% network uptime guarantee.',
   },
   {
     id: 6,

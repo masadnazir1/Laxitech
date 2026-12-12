@@ -46,7 +46,7 @@ function ServiceTabs({ service, onChange, scope, panelId }: {
   };
 
   return (
-    <div className="lx-service-tabs" role="tablist" aria-label="Explore Laxitech services">
+    <div className="lx-service-tabs" role="tablist" aria-label="Laxitech services">
       {HERO_SERVICES.map((item, index) => {
         const Icon = ICONS[item.id];
         const selected = service === item.id;
@@ -152,7 +152,7 @@ export function MacBookStage({ showTable = true }: { showTable?: boolean }) {
           if (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom) setDialogOpen(false);
         }
       }}>
-        <div className="lx-preview-dialog-header"><div><h2 id={`${id}-dialog-title`}>See the possibilities.</h2><p>Explore the engineering behind your next project.</p></div><button type="button" onClick={() => setDialogOpen(false)} aria-label="Close interactive preview"><X /></button></div>
+        <div className="lx-preview-dialog-header"><div><h2 id={`${id}-dialog-title`}>Interactive preview.</h2><p>See how each service is built.</p></div><button type="button" onClick={() => setDialogOpen(false)} aria-label="Close interactive preview"><X /></button></div>
         {dialogOpen && <><ServiceTabs service={service} onChange={setService} scope={`${id}-dialog`} panelId={`${id}-dialog-panel`} /><div id={`${id}-dialog-panel`} role="tabpanel" aria-labelledby={`${id}-dialog-${service}`}><HeroServiceDemo service={service} /></div></>}
       </dialog>
     </div>

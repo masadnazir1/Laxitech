@@ -6,8 +6,8 @@ import { PageIntro, PageClose, Reveal } from '@/components/site/Primitives';
 import { siteMetadata } from '@/lib/siteMetadata';
 
 export const metadata = siteMetadata(
-  'Engineering Insights & Technology Guides',
-  'Practical engineering insights, architecture guides, and technical deep-dives on cloud migration, VPS infrastructure, and business email protocols.',
+  'Engineering Insights | Cloud, VPS & Email Guides',
+  'Practical guides on VPS sizing, cloud migration and business email authentication, written by the Laxitech engineering team.',
   '/insights'
 );
 
@@ -22,7 +22,7 @@ export default function InsightsPage() {
     <>
       <PageIntro
         breadcrumbs={breadcrumbs}
-        lines={['Useful thinking.', 'Practical answers.']}
+        lines={['Engineering', 'insights.']}
         description="A few things worth understanding before your next technical decision."
       />
       <section className="site-container site-insights-grid">

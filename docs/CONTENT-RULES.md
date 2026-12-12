@@ -33,15 +33,17 @@ Do **not** reintroduce these (they were removed for being unverifiable or mislea
 
 ## 3. Approved product facts
 
-### NVMe Cloud VPS
+### Cloud VPS
 
-| Plan     | Price (PKR/mo) | vCPU    | RAM  | NVMe   | Bandwidth |
-| -------- | -------------- | ------- | ---- | ------ | --------- |
-| Starter  | 999            | 1 core  | 2 GB | 30 GB  | 1 TB      |
-| Business | 1,799          | 2 cores | 4 GB | 60 GB  | 2 TB      |
-| Pro      | 3,299          | 4 cores | 8 GB | 120 GB | 4 TB      |
+| Plan     | Price (PKR/mo)   | vCPU     | RAM   | Storage                 | Port       | Traffic   |
+| -------- | ---------------- | -------- | ----- | ----------------------- | ---------- | --------- |
+| Starter  | 2,500 (3,000 1st) | 4 cores | 8 GB  | 100 GB SSD              | 200 Mbit/s | Unlimited |
+| Business | 3,000            | 6 cores  | 12 GB | 200 GB SSD              | 300 Mbit/s | Unlimited |
+| Pro      | 5,999            | 8 cores  | 24 GB | 300 GB SSD / 150 GB NVMe | 600 Mbit/s | Unlimited |
 
-Positioning: Pakistan-hosted, local-currency billing, NVMe storage, workload-fit sizing, custom
+More storage is available on every plan. "Unlimited" traffic is subject to fair use.
+
+Positioning: Pakistan-hosted, local-currency billing, SSD and NVMe storage, workload-fit sizing, custom
 configurations and dedicated servers on request. Do not add latency, uptime or customer numbers.
 
 ### GXMail

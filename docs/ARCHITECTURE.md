@@ -115,8 +115,10 @@ second source of truth for a price or a service name.
 
 ### Product facts (single source of truth)
 
-- VPS: `Starter` 999 / 1 vCPU / 2 GB / 30 GB / 1 TB; `Business` 1,799 / 2 / 4 GB / 60 GB / 2 TB;
-  `Pro` 3,299 / 4 / 8 GB / 120 GB / 4 TB.
+- VPS: `Starter` 2,500 (3,000 first month) / 4 vCPU / 8 GB / 100 GB SSD / 200 Mbit/s;
+  `Business` 3,000 / 6 / 12 GB / 200 GB SSD / 300 Mbit/s; `Pro` 5,999 / 8 / 24 GB /
+  300 GB SSD or 150 GB NVMe / 600 Mbit/s. All plans include unlimited traffic and more
+  storage on request.
 - GXMail: `GXMAIL_PLANS` contains Starter (250/month or 3,000/year), Business (333/month or
   3,999/year) and Business Pro (500/month or 5,999/year), plus each tier's published limits.
 - GXNotify: `GXNOTIFY_PLANS` contains Starter (500/month), Business (1,999/month) and Business Pro

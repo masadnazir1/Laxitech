@@ -2,8 +2,11 @@ export type HeroDirection = 'editorial' | 'cinematic';
 export type HeroService = 'software' | 'automation' | 'cloud';
 
 export const HERO_COPY = {
-  lines: ['Your business.', 'Better engineered.'],
-  description: 'Custom software, intelligent automation and cloud infrastructure. Built around your business, from the first conversation to the next chapter.',
+  fixedLine: 'We engineer',
+  rotating: ['custom software.', 'mobile apps.', 'cloud systems.', 'smart automation.', 'secure platforms.'],
+  srText: 'We engineer custom software, mobile apps, cloud systems and automation.',
+  subheading: 'Built around the way your business works.',
+  description: 'Custom software, automation and cloud infrastructure for your business, from the first conversation through launch and support.',
   primaryLabel: 'Get a quote',
   primaryHref: '/contact',
   secondaryLabel: 'Explore services',

@@ -1,7 +1,7 @@
 # Laxitech — marketing & product site
 
 Production-style marketing site for **Laxitech** (enterprise software, cloud architecture and
-Pakistan-hosted infrastructure), plus the product pages for **NVMe Cloud VPS**, **GXMail**
+Pakistan-hosted infrastructure), plus the product pages for **Cloud VPS**, **GXMail**
 business email and **GXNotify** multi-channel notifications.
 
 Built with **Next.js 16.4.3 (App Router)**, **React 19**, **TypeScript (strict)**, **Tailwind CSS 4**,

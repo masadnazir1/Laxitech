@@ -14,7 +14,8 @@ A Next.js 16 (App Router) marketing and product site for **Laxitech**, an engine
 offering custom software, cloud architecture, IT infrastructure, DevOps, AI automation and
 security engineering. It also sells three products:
 
-- **NVMe Cloud VPS** — Pakistan-hosted plans at PKR 999 / 1,799 / 3,299 per month.
+- **Cloud VPS** — Pakistan-hosted plans at PKR 2,500 / 3,000 / 5,999 per month, with a
+  3,000 first month on the Starter plan.
 - **GXMail** — three custom-domain email tiers: Starter at PKR 250/month or 3,000/year,
   Business at 333/month or 3,999/year, and Business Pro at 500/month or 5,999/year.
 - **GXNotify** — one notification API for email, SMS and FCM push, with monthly plans at

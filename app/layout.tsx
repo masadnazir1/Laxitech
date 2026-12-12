@@ -10,16 +10,18 @@ import { Footer } from '@/components/layout/Footer';
 import { RoutePreloader } from '@/components/layout/RoutePreloader';
 import { MotionProvider } from '@/components/motion/MotionProvider';
 import { LiveAtmosphereField } from '@/components/motion/LiveAtmosphereField';
+import { JsonLd } from '@/components/seo/JsonLd';
+import { getOrganizationSchema, getWebSiteSchema } from '@/lib/schema';
 import { SITE, SITE_URL } from '@/data/laxitechSite';
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: 'Laxitech | Software, cloud & engineering',
+    default: 'Laxitech | Software, Cloud & Engineering in Pakistan',
     template: '%s | Laxitech',
   },
   description:
-    'Custom software, intelligent automation and dependable infrastructure. Laxitech is your engineering partner from idea to operation.',
+    'Laxitech builds custom software, cloud infrastructure and automation for businesses in Pakistan, with one engineering team from idea to operation.',
   authors: [{ name: SITE.name, url: SITE_URL }],
   creator: SITE.name,
   openGraph: {
@@ -27,9 +29,9 @@ export const metadata: Metadata = {
     locale: 'en_US',
     url: SITE_URL,
     siteName: 'Laxitech',
-    title: 'Laxitech | Software, cloud & engineering',
+    title: 'Laxitech | Software, Cloud & Engineering in Pakistan',
     description:
-      'Custom software, intelligent automation and dependable infrastructure. Laxitech is your engineering partner from idea to operation.',
+      'Laxitech builds custom software, cloud infrastructure and automation for businesses in Pakistan, with one engineering team from idea to operation.',
     images: [
       {
         url: '/opengraph-image',
@@ -41,9 +43,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Laxitech | Software, cloud & engineering',
+    title: 'Laxitech | Software, Cloud & Engineering in Pakistan',
     description:
-      'Custom software, intelligent automation and dependable infrastructure. Laxitech is your engineering partner from idea to operation.',
+      'Laxitech builds custom software, cloud infrastructure and automation for businesses in Pakistan, with one engineering team from idea to operation.',
     images: ['/opengraph-image'],
   },
   icons: {
@@ -73,6 +75,7 @@ export default function RootLayout({
         />
       </head>
       <body className="bg-bg text-fg font-sans antialiased">
+        <JsonLd data={[getOrganizationSchema(), getWebSiteSchema()]} />
         <a className="site-skip-link" href="#vv-main">Skip to content</a>
         <ThemeProvider>
           <MotionProvider>

@@ -8,8 +8,8 @@ import { JsonLd } from '@/components/seo/JsonLd';
 import { getAboutPageSchema } from '@/lib/schema';
 
 export const metadata = siteMetadata(
-  'About Our Engineering Team & Technology Partner',
-  'Meet Laxitech, your dedicated engineering team delivering modern software systems, resilient cloud infrastructure, and practical technology solutions.',
+  'About Laxitech | Engineering Team',
+  'Meet the engineers behind Laxitech: custom software, cloud architecture and infrastructure operations in one practical engineering partnership.',
   '/about'
 );
 
@@ -24,7 +24,7 @@ export default function AboutPage() {
       <JsonLd data={getAboutPageSchema()} />
       <PageIntro
         breadcrumbs={breadcrumbs}
-        lines={['Engineers.', 'And your partners.']}
+        lines={['About Laxitech.', 'Engineers and', 'your partners.']}
         description="We bring the people who build software and the people who run it into one conversation."
       />
       <section className="site-container site-about-statement">
@@ -36,12 +36,12 @@ export default function AboutPage() {
         <ServiceDiagram kind="software" label="One engineering partnership" nodes={['Your ambition', 'Our engineering', 'Your next chapter']} />
       </section>
       <section className="site-section site-container">
-        <SectionHeading title={<>The way we work<br />is part of the work.</>} />
+        <SectionHeading title="What we value." />
         <div className="site-values-grid">
           {[
             ['Clarity before complexity.', 'Make the scope, architecture and trade-offs understandable. The best decision is one your team can stand behind.'],
             ['People behind the systems.', 'Work with engineers who understand the context, take responsibility and communicate directly.'],
-            ['Ownership that lasts.', 'Build maintainable systems and a useful handover, so your next chapter is not tied to a black box.'],
+            ['Ownership that lasts.', 'Build maintainable systems and a useful handover, so your team can keep working on them.'],
           ].map(([title, text]) => (
             <Reveal key={title}>
               <h3>{title}</h3>
@@ -55,7 +55,7 @@ export default function AboutPage() {
           <Reveal>
             <p>From a single technical challenge to the systems your business runs on.</p>
             <Link className="site-inline-link" href="/services">
-              Meet the engineering practice <ArrowUpRight />
+              View engineering services <ArrowUpRight />
             </Link>
           </Reveal>
         </div>

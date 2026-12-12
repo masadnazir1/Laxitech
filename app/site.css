@@ -271,9 +271,12 @@
 .site-plan-price { display: flex; align-items: baseline; gap: 9px; margin-top: 30px; font-variant-numeric: tabular-nums; }
 .site-plan-price strong { font-family: var(--font-walsheim); font-size: clamp(38px, 4vw, 57px); font-weight: 500; line-height: 1; letter-spacing: -0.045em; }
 .site-plan-price > span { color: var(--lx-muted); font-size: 14px; }
+.site-price-plan > .site-billing-note { display: block; margin-top: 10px; font-size: 13px; line-height: 1.5; }
 .site-price-plan > p { min-height: 74px; margin-top: 23px; font-size: 16px; line-height: 1.65; color: var(--lx-muted); }
 .site-price-plan dl { margin: 27px 0 33px; }
-.site-price-plan dl > div { display: flex; justify-content: space-between; padding-block: 13px; border-bottom: 1px solid var(--lx-rule); font-size: 14px; }
+.site-price-plan dl > div { display: flex; justify-content: space-between; gap: 18px; padding-block: 13px; border-bottom: 1px solid var(--lx-rule); font-size: 14px; }
+.site-price-plan dl dd { text-align: right; }
+.site-price-plan dl small { display: block; margin-top: 2px; color: var(--lx-muted); font-size: 12px; line-height: 1.4; }
 .site-price-plan dt { color: var(--lx-muted); }
 .site-price-plan > .lx-magnetic { margin-top: auto; }
 .site-pricing-note { margin-top: 28px; font-size: 14px; color: var(--lx-muted); }

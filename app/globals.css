@@ -732,12 +732,6 @@ option {
   overflow: hidden;
 }
 
-@media (pointer: coarse) {
-  .vv-roll {
-    display: none;
-  }
-}
-
 .vv-roll-char {
   white-space: pre;
   transition: translate 340ms var(--lx-motion-ease);
@@ -747,11 +741,17 @@ option {
   translate: 0;
 }
 
-.vv-roll-char > span {
+.vv-roll-char > span,
+.vv-roll-char::after {
   box-sizing: initial;
   height: 1lh;
   padding-block: var(--vv-roll-bleed);
   flex: none;
+  white-space: pre;
+}
+
+.vv-roll-char::after {
+  content: attr(data-char);
 }
 
 :is(a, button, .group):focus-visible .vv-roll-char,

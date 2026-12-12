@@ -64,16 +64,13 @@ export function Navbar() {
 
   return (
     <>
-      {/* ─── Fixed Header Shell with Scroll Transitions ─── */}
       <header
         className="site-nav-shell fixed inset-x-0 top-0 z-[200] bg-bg"
       >
-        {/* ─── Inner Navigation Bar ─── */}
         <nav
           aria-label="Primary Navigation"
           className="site-container grid grid-cols-[auto_1fr] items-center gap-5 py-4 min-[981px]:grid-cols-[1fr_auto_1fr]"
         >
-          {/* Brand Emblem Logo */}
           <Link
             href="/"
             onClick={() => setIsMenuOpen(false)}
@@ -83,8 +80,6 @@ export function Navbar() {
           >
             <LaxitechWordmark />
           </Link>
-
-          {/* Desktop Center Navigation Links */}
           <div className="hidden items-center gap-7 min-[981px]:flex">
             {NAV_LINKS.map((link) => {
               const active = isLinkActive(link.href);
@@ -103,10 +98,7 @@ export function Navbar() {
               );
             })}
           </div>
-
-          {/* Right Action Cluster */}
           <div className="flex items-center gap-2 justify-self-end min-[981px]:gap-3.5">
-            {/* Theme Switch Toggle */}
             <button
               type="button"
               onClick={(e) => toggleTheme(e)}
@@ -117,23 +109,14 @@ export function Navbar() {
             >
               {resolvedTheme === 'dark' ? <Sun className="size-[18px]" strokeWidth={1.6} aria-hidden="true" /> : <Moon className="size-[18px]" strokeWidth={1.6} aria-hidden="true" />}
             </button>
-
-            {/* CTA Button with Split-Character Roll */}
             <Link
               href="/contact"
               onClick={() => setIsMenuOpen(false)}
               prefetch={true}
               className="site-nav-quote hidden h-11 shrink-0 items-center rounded-full bg-fg px-5 text-[13px] font-medium tracking-[-0.01em] whitespace-nowrap text-bg transition-colors min-[430px]:inline-flex"
             >
-              <span className="min-[981px]:hidden">
-                <SplitRollText text="Quote" />
-              </span>
-              <span className="hidden min-[981px]:inline">
-                <SplitRollText text="Get a Quote" />
-              </span>
+              <SplitRollText text="Get a Quote" />
             </Link>
-
-            {/* Mobile Hamburger Button */}
             <button
               ref={menuButtonRef}
               type="button"
@@ -161,8 +144,6 @@ export function Navbar() {
           </div>
         </nav>
       </header>
-
-      {/* ─── Mobile Fullscreen Menu Drawer ─── */}
       <div
         id="laxitech-mobile-navigation"
         aria-hidden={!isMenuOpen}

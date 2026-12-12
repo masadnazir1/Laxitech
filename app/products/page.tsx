@@ -5,8 +5,8 @@ import { JsonLd } from '@/components/seo/JsonLd';
 import { getProductsCollectionSchema } from '@/lib/schema';
 
 export const metadata = siteMetadata(
-  'Cloud Products, Business Email & Messaging API',
-  'Explore proprietary Laxitech products: low-latency Pakistan-hosted NVMe VPS hosting, GXMail business email suites, and the GXNotify multi-channel API.',
+  'Cloud Products | VPS, Business Email & API',
+  'Pakistan-hosted VPS, GXMail business email and the GXNotify notification API, built and supported by the Laxitech engineering team.',
   '/products'
 );
 
@@ -21,7 +21,7 @@ export default function ProductsPage() {
       <JsonLd data={getProductsCollectionSchema()} />
       <PageIntro
         breadcrumbs={breadcrumbs}
-        lines={['Made by us.', 'Built for you.']}
+        lines={['Three products.', 'Built and supported', 'by our team.']}
         description="Infrastructure, business email and notification tools for the systems your team uses every day, with the engineering team behind them."
       />
       <ProductShowcase />

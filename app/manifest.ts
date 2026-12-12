@@ -4,7 +4,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: 'Laxitech',
     short_name: 'Laxitech',
-    description: 'Custom software, intelligent automation and dependable infrastructure.',
+    description: 'Custom software, automation and cloud infrastructure.',
     start_url: '/',
     display: 'standalone',
     background_color: '#0b0d11',

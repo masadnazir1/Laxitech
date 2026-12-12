@@ -43,7 +43,7 @@ export const ENGINEERING_SERVICES: EngineeringService[] = [
     name: "Custom software engineering",
     headline: ["Software that", "works for you."],
     summary:
-      "Web platforms, mobile experiences and desktop applications built around the way your business works.",
+      "Web platforms, mobile applications and desktop software built around the way your business works.",
     introduction:
       "Your processes should shape your software. We work with your team to turn a real business problem into a maintainable product, with clear interfaces, thoughtful data models and room to evolve.",
     deliverables: [
@@ -76,9 +76,9 @@ export const ENGINEERING_SERVICES: EngineeringService[] = [
     slug: "cloud-architecture",
     kind: "cloud",
     name: "Cloud architecture & migration",
-    headline: ["Cloud without", "the complexity."],
+    headline: ["Cloud architecture", "that fits."],
     summary:
-      "Thoughtful cloud architecture, careful migrations and infrastructure that fits your workload.",
+      "Cloud architecture, migrations and infrastructure sized to your workload.",
     introduction:
       "Moving to the cloud is an engineering decision, not a checklist. We assess your application, dependencies and operating needs before designing a migration path and a cloud environment you can understand.",
     deliverables: [
@@ -119,7 +119,7 @@ export const ENGINEERING_SERVICES: EngineeringService[] = [
     slug: "infrastructure",
     kind: "infrastructure",
     name: "IT infrastructure & operations",
-    headline: ["A stronger", "foundation."],
+    headline: ["Infrastructure", "you can operate."],
     summary:
       "Servers, networks, virtualization and recovery systems designed to support everyday operations.",
     introduction:
@@ -154,7 +154,7 @@ export const ENGINEERING_SERVICES: EngineeringService[] = [
     slug: "devops-automation",
     kind: "devops",
     name: "DevOps & delivery automation",
-    headline: ["Ship with", "confidence."],
+    headline: ["Release with", "a repeatable process."],
     summary:
       "Repeatable environments, automated checks and a more dependable path from code to production.",
     introduction:
@@ -197,9 +197,9 @@ export const ENGINEERING_SERVICES: EngineeringService[] = [
     slug: "ai-automation",
     kind: "automation",
     name: "AI & workflow automation",
-    headline: ["Less repetition.", "More possibility."],
+    headline: ["Less repetition.", "Clearer workflows."],
     summary:
-      "Connected workflows and focused AI tools that help your team get useful work done.",
+      "Connected workflows and AI tools built around specific tasks in your business.",
     introduction:
       "Start with the work, then choose the technology. We look for repeatable processes, disconnected tools and time-consuming information tasks, and build automation with clear boundaries and human oversight.",
     deliverables: [
@@ -232,7 +232,7 @@ export const ENGINEERING_SERVICES: EngineeringService[] = [
     slug: "security-engineering",
     kind: "security",
     name: "Security & backend engineering",
-    headline: ["Protection at", "every layer."],
+    headline: ["Security built", "into the design."],
     summary:
       "Access control, encryption and application hardening built into your systems from the beginning.",
     introduction:
@@ -284,38 +284,60 @@ export const SERVICE_ALIASES: Record<string, string> = {
   "maintenance-and-ongoing-support": "/services/infrastructure",
 };
 
-export const VPS_PLANS = [
+export type VpsPlan = {
+  name: string;
+  price: number;
+  priceNote: string;
+  cpu: string;
+  ram: string;
+  storage: string;
+  storageNote: string;
+  port: string;
+  bandwidth: string;
+  description: string;
+};
+
+export const VPS_PLANS: VpsPlan[] = [
   {
     name: "Starter",
-    price: 999,
-    cpu: "1 core",
-    ram: "2 GB",
-    storage: "30 GB",
-    bandwidth: "1 TB",
+    price: 2500,
+    priceNote: "PKR 3,000 for the first month.",
+    cpu: "4 vCPU cores",
+    ram: "8 GB",
+    storage: "100 GB SSD",
+    storageNote: "More storage available",
+    port: "200 Mbit/s",
+    bandwidth: "Unlimited*",
     description:
-      "A solid beginning for a website, small API or development environment.",
+      "A production-ready starting point for websites, APIs and containerised applications.",
   },
   {
     name: "Business",
-    price: 1799,
-    cpu: "2 cores",
-    ram: "4 GB",
-    storage: "60 GB",
-    bandwidth: "2 TB",
+    price: 3000,
+    priceNote: "Billed monthly in PKR.",
+    cpu: "6 vCPU cores",
+    ram: "12 GB",
+    storage: "200 GB SSD",
+    storageNote: "More storage available",
+    port: "300 Mbit/s",
+    bandwidth: "Unlimited*",
     description:
-      "More room for production applications, Docker and growing workloads.",
+      "More compute and a faster port for growing applications, databases and busy services.",
   },
   {
     name: "Pro",
-    price: 3299,
-    cpu: "4 cores",
-    ram: "8 GB",
-    storage: "120 GB",
-    bandwidth: "4 TB",
+    price: 5999,
+    priceNote: "Billed monthly in PKR.",
+    cpu: "8 vCPU cores",
+    ram: "24 GB",
+    storage: "300 GB SSD / 150 GB NVMe",
+    storageNote: "More storage available",
+    port: "600 Mbit/s",
+    bandwidth: "Unlimited*",
     description:
-      "Capacity for busier applications, multiple services and larger databases.",
+      "High-capacity compute and fast NVMe storage for demanding workloads and multiple services.",
   },
-] as const;
+];
 
 /**
  * GXMail's published plans. These values mirror the GXMail administration

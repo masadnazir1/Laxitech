@@ -49,7 +49,7 @@ export function CloudPreview() {
     <EngineeringIllustration kind="vps" caption={false} />
     <div className="site-plan-explorer">
       <SelectionControl label="Preview VPS plan" value={plan} onChange={setPlan} options={VPS_PLANS.map((item) => ({ value: item.name, label: item.name }))} />
-      <div aria-live="polite" aria-atomic="true"><TransitionPanel activeKey={plan}><dl className="site-resource-summary">{[['Compute', selected.cpu], ['Memory', selected.ram], ['NVMe storage', selected.storage]].map(([label, value]) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl><p className="site-config-price">PKR <strong>{selected.price.toLocaleString('en-US')}</strong> / month</p></TransitionPanel></div>
+      <div aria-live="polite" aria-atomic="true"><TransitionPanel activeKey={plan}><dl className="site-resource-summary">{[['Compute', selected.cpu], ['Memory', selected.ram], ['Storage', selected.storage]].map(([label, value]) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl><p className="site-config-price">PKR <strong>{selected.price.toLocaleString('en-US')}</strong> / month</p></TransitionPanel></div>
     </div>
   </div>;
 }
@@ -58,28 +58,28 @@ export function ProductShowcase() {
   const [active, setActive] = useState<'cloud' | 'mail' | 'notify'>('cloud');
   const product = active === 'cloud'
     ? {
-      title: <>A local home.<br />A bigger future.</>,
-      copy: 'Pakistan-hosted NVMe servers with practical resource tiers and predictable PKR billing. Start small, then choose the capacity your workload needs.',
+      title: <>Pakistan-hosted<br />VPS hosting.</>,
+      copy: 'Pakistan-hosted VPS with SSD storage, clear resource tiers and monthly PKR billing. Choose the capacity your workload needs.',
       price: VPS_PLANS[0].price,
       href: '/products/vps',
-      action: 'Explore cloud hosting',
+      action: 'Compare VPS plans',
       preview: <CloudPreview />,
     }
     : active === 'mail'
       ? {
-        title: <>Your business.<br />Your email.</>,
+        title: <>Business email<br />on your domain.</>,
         copy: 'Professional email on your own domain, with plan-based mailbox capacity, shared storage, secure access and central administration.',
         price: GXMAIL_PLANS[0].billing.monthly.price,
         href: '/products/gxmail',
-        action: 'Discover GXMail',
+        action: 'View GXMail plans',
         preview: <MailPreview />,
       }
       : {
-        title: <>Every notification.<br />One simple API.</>,
+        title: <>Email, SMS and push<br />in one API.</>,
         copy: 'Send email, SMS and FCM push through one notification workflow, using your own providers with templates, retries and delivery history.',
         price: GXNOTIFY_PLANS[0].price,
         href: '/products/gxnotify',
-        action: 'Discover GXNotify',
+        action: 'View GXNotify plans',
         preview: <NotifyPreview />,
       };
 
@@ -87,8 +87,8 @@ export function ProductShowcase() {
     <section className="site-section site-product-section" data-atmosphere="silk">
       <div className="site-container">
         <SectionHeading
-          title={<>Our engineering.<br />Your everyday tools.</>}
-          description="Purpose-built products, backed by the team that builds your systems."
+          title="Products built by our engineering team."
+          description="Built and supported by the same team that builds your systems."
           action="View all products"
           href="/products"
         />
@@ -115,7 +115,7 @@ export function ProductShowcase() {
           </Reveal>
         </div>
         <div className="site-products-directory-links mt-8 pt-6 border-t border-line-strong flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-fg-muted">
-          <span>Explore products:</span>
+          <span>Products:</span>
           <Link href="/products/vps" className="font-medium hover:text-fg transition-colors">
             Pakistan VPS Hosting
           </Link>
@@ -132,13 +132,13 @@ export function ProductShowcase() {
 }
 
 export function VpsPricing() {
-  return <section id="pricing" className="site-section site-container" data-atmosphere="silk"><SectionHeading title={<>Room to grow.<br />Clear pricing.</>} description="Pakistan-hosted VPS plans. Monthly billing in Pakistani Rupees." /><div className="site-pricing-grid">{VPS_PLANS.map((plan, index) => <Reveal key={plan.name} className="site-price-plan" delay={index * 0.07}><div className="site-plan-name"><h3>{plan.name}</h3></div><div className="site-plan-price"><span>PKR</span><strong>{plan.price.toLocaleString('en-US')}</strong><span>/ mo</span></div><p>{plan.description}</p><dl>{[['vCPU', plan.cpu], ['Memory', plan.ram], ['NVMe storage', plan.storage], ['Bandwidth', plan.bandwidth]].map(([label, value]) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl><SiteButton href={SITE.cloudPortal} external>{`Choose ${plan.name}`}</SiteButton></Reveal>)}</div><p className="site-pricing-note">Need a different configuration or a dedicated server? <Link href="/contact?service=Custom%20infrastructure">Let’s scope your infrastructure.</Link></p></section>;
+  return <section id="pricing" className="site-section site-container" data-atmosphere="silk"><SectionHeading title="VPS plans and pricing." description="Pakistan-hosted VPS plans. Monthly billing in Pakistani Rupees." /><div className="site-pricing-grid">{VPS_PLANS.map((plan, index) => <Reveal key={plan.name} className="site-price-plan" delay={index * 0.07}><div className="site-plan-name"><h3>{plan.name}</h3></div><div className="site-plan-price"><span>PKR</span><strong>{plan.price.toLocaleString('en-US')}</strong><span>/ mo</span></div><span className="site-billing-note">{plan.priceNote}</span><p>{plan.description}</p><dl>{[['vCPU', plan.cpu], ['Memory', plan.ram], ['Storage', plan.storage], ['Port', plan.port], ['Traffic', plan.bandwidth]].map(([label, value]) => <div key={label}><dt>{label}</dt><dd>{value}{label === 'Storage' ? <small>{plan.storageNote}</small> : null}</dd></div>)}</dl><SiteButton href={SITE.cloudPortal} external>{`Choose ${plan.name}`}</SiteButton></Reveal>)}</div><p className="site-pricing-note">*Unlimited traffic is subject to fair use. Need more storage, a different port speed or a dedicated server? <Link href="/contact?service=Custom%20infrastructure">Let’s scope your infrastructure.</Link></p></section>;
 }
 
 export function MailPricing() {
   const [billing, setBilling] = useState<MailBilling>('monthly');
   const annual = billing === 'yearly';
-  return <section className="site-section site-container" id="pricing" data-atmosphere="silk"><div className="site-mail-pricing-heading"><SectionHeading title={<>A plan for<br />every workspace.</>} description="Choose mailbox, storage and sending capacity with clear billing in Pakistani Rupees." /><SelectionControl className="site-billing-choice" label="GXMail billing period" value={billing} onChange={setBilling} options={[{ value: 'monthly', label: 'Monthly' }, { value: 'yearly', label: 'Yearly' }]} /></div><div className="site-pricing-grid site-mail-plan-grid">{GXMAIL_PLANS.map((plan, index) => {
+  return <section className="site-section site-container" id="pricing" data-atmosphere="silk"><div className="site-mail-pricing-heading"><SectionHeading title="GXMail plans and pricing." description="Choose mailbox, storage and sending capacity with clear billing in Pakistani Rupees." /><SelectionControl className="site-billing-choice" label="GXMail billing period" value={billing} onChange={setBilling} options={[{ value: 'monthly', label: 'Monthly' }, { value: 'yearly', label: 'Yearly' }]} /></div><div className="site-pricing-grid site-mail-plan-grid">{GXMAIL_PLANS.map((plan, index) => {
     const selectedBilling = plan.billing[billing];
     const alternateBilling = plan.billing[annual ? 'monthly' : 'yearly'];
     const mailboxStorage = plan.maxMailboxStorageGb === null
@@ -159,7 +159,7 @@ export function MailPricing() {
 }
 
 export function NotifyPricing() {
-  return <section className="site-section site-container" id="pricing" data-atmosphere="silk"><SectionHeading title={<>Start small.<br />Scale when you need to.</>} description="Monthly notification capacity with local PKR billing and clear limits for every channel." /><div className="site-pricing-grid site-notify-plan-grid">{GXNOTIFY_PLANS.map((plan, index) => {
+  return <section className="site-section site-container" id="pricing" data-atmosphere="silk"><SectionHeading title="GXNotify plans and pricing." description="Monthly notification capacity with local PKR billing and clear limits for every channel." /><div className="site-pricing-grid site-notify-plan-grid">{GXNOTIFY_PLANS.map((plan, index) => {
     const details = [
       ['Projects', formatPrice(plan.limits.projects)],
       ['Email notifications', formatPrice(plan.limits.email)],
