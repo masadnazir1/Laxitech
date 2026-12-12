@@ -13,6 +13,7 @@ import { LiveAtmosphereField } from '@/components/motion/LiveAtmosphereField';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { getOrganizationSchema, getWebSiteSchema } from '@/lib/schema';
 import { SITE, SITE_URL } from '@/data/laxitechSite';
+import { Analytics } from '@vercel/analytics/next';
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -75,17 +76,18 @@ export default function RootLayout({
         />
       </head>
       <body className="bg-bg text-fg font-sans antialiased">
+        <Analytics />
         <JsonLd data={[getOrganizationSchema(), getWebSiteSchema()]} />
         <a className="site-skip-link" href="#vv-main">Skip to content</a>
         <ThemeProvider>
           <MotionProvider>
-          <LiveAtmosphereField />
-          <RoutePreloader />
-          <Navbar />
-          <main id="vv-main" tabIndex={-1} className="relative z-[1] isolate outline-none">
-            {children}
-          </main>
-          <Footer />
+            <LiveAtmosphereField />
+            <RoutePreloader />
+            <Navbar />
+            <main id="vv-main" tabIndex={-1} className="relative z-[1] isolate outline-none">
+              {children}
+            </main>
+            <Footer />
           </MotionProvider>
         </ThemeProvider>
       </body>
